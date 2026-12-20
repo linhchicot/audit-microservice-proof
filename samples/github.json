@@ -1,0 +1,50 @@
+{
+    "id": "3100fe91-41fc-4f8c-960b-603690457f36",
+    "url": "https://github.com/linhchicot",
+    "priority": "low",
+    "status": "done",
+    "result": {
+        "url": "https://github.com/linhchicot",
+        "title": "linhchicot \u00b7 GitHub",
+        "final_url": "https://github.com/linhchicot",
+        "lighthouse": {
+            "cls": 3.852941093418527e-05,
+            "lcp_ms": 7793,
+            "scores": {
+                "seo": 1,
+                "performance": 0.38,
+                "accessibility": 0.95,
+                "best-practices": 0.96
+            },
+            "tbt_ms": 1142,
+            "speed_index_ms": 5918,
+            "lighthouse_version": "12.2.1"
+        },
+        "navigation": {
+            "paint": {
+                "first-paint": 1284,
+                "first-contentful-paint": 1592
+            },
+            "ttfb_ms": 566,
+            "resources": 69,
+            "load_event_ms": 2512,
+            "transfer_bytes": 33138,
+            "dom_content_loaded_ms": 1827
+        },
+        "http_status": 200,
+        "load_ms_wall": 2569,
+        "chromium_args": [
+            "--disable-dev-shm-usage",
+            "--no-sandbox",
+            "--disable-gpu"
+        ],
+        "console_errors": [],
+        "failed_requests": [],
+        "screenshot_path": "/data/screenshots/3100fe91-41fc-4f8c-960b-603690457f36.png",
+        "failed_request_count": 0
+    },
+    "error": null,
+    "created_at": "2026-12-20T23:49:46.666699+00:00",
+    "started_at": "2026-12-20T23:51:04.305140+00:00",
+    "finished_at": "2026-12-20T23:51:47.577932+00:00"
+}

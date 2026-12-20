@@ -1,0 +1,74 @@
+{
+    "id": "50af6f22-171c-4f96-9d8c-6ea80f06ebb8",
+    "url": "https://n8n.io/",
+    "priority": "low",
+    "status": "done",
+    "result": {
+        "url": "https://n8n.io/",
+        "title": "AI Workflow Automation Platform - n8n",
+        "final_url": "https://n8n.io/",
+        "lighthouse": {
+            "cls": 0.004269889792930504,
+            "lcp_ms": 7062,
+            "scores": {
+                "seo": 0.92,
+                "performance": 0.29,
+                "accessibility": 0.99,
+                "best-practices": 0.93
+            },
+            "tbt_ms": 4123,
+            "speed_index_ms": 8603,
+            "lighthouse_version": "12.2.1"
+        },
+        "navigation": {
+            "paint": {
+                "first-paint": 283,
+                "first-contentful-paint": 1365
+            },
+            "ttfb_ms": 151,
+            "resources": 250,
+            "load_event_ms": 6401,
+            "transfer_bytes": 76221,
+            "dom_content_loaded_ms": 2004
+        },
+        "http_status": 200,
+        "load_ms_wall": 6408,
+        "chromium_args": [
+            "--disable-dev-shm-usage",
+            "--no-sandbox",
+            "--disable-gpu"
+        ],
+        "console_errors": [
+            "[Report Only] Refused to execute inline script because it violates the following Content Security Policy directive: \"script-src 'self' 'sha256-4pl9dZH8ght2nZ3AX1mV23mwuukxsklzULVnAeIEKbg=' https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2.0.0/webcomponents-loader.js https://www.unpkg.com",
+            "[Report Only] Refused to execute inline script because it violates the following Content Security Policy directive: \"script-src 'self' 'sha256-4pl9dZH8ght2nZ3AX1mV23mwuukxsklzULVnAeIEKbg=' https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2.0.0/webcomponents-loader.js https://www.unpkg.com",
+            "[Report Only] Refused to execute inline script because it violates the following Content Security Policy directive: \"script-src 'self' 'sha256-4pl9dZH8ght2nZ3AX1mV23mwuukxsklzULVnAeIEKbg=' https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2.0.0/webcomponents-loader.js https://www.unpkg.com",
+            "[Report Only] Refused to connect to 'https://cdn.jsdelivr.net/npm/@lottiefiles/dotlottie-web@0.81.0/dist/dotlottie-player.wasm' because it violates the following Content Security Policy directive: \"connect-src 'self' https://api.n8n.io/ https://*.google-analytics.com https://*.analytics.google.com h",
+            "[Report Only] Refused to connect to 'https://cdn.jsdelivr.net/npm/@lottiefiles/dotlottie-web@0.81.0/dist/dotlottie-player.wasm' because it violates the following Content Security Policy directive: \"connect-src 'self' https://api.n8n.io/ https://*.google-analytics.com https://*.analytics.google.com h",
+            "[Report Only] Refused to compile or instantiate WebAssembly module because 'unsafe-eval' is not an allowed source of script in the following Content Security Policy directive: \"script-src 'self' 'sha256-4pl9dZH8ght2nZ3AX1mV23mwuukxsklzULVnAeIEKbg=' https://cdn.jsdelivr.net/npm/@webcomponents/webcomp",
+            "[Report Only] Refused to load the script 'https://cdn.cookie-script.com/iabtcf/2.3/iab_stub.js' because it violates the following Content Security Policy directive: \"script-src 'self' 'sha256-4pl9dZH8ght2nZ3AX1mV23mwuukxsklzULVnAeIEKbg=' https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2.",
+            "[Report Only] Refused to load the script 'https://cdn.cookie-script.com/s/5c21561bbdd60ecf2d50f10b54b299cb.js' because it violates the following Content Security Policy directive: \"script-src 'self' 'sha256-4pl9dZH8ght2nZ3AX1mV23mwuukxsklzULVnAeIEKbg=' https://cdn.jsdelivr.net/npm/@webcomponents/web",
+            "[Report Only] Refused to evaluate a string as JavaScript because 'unsafe-eval' is not an allowed source of script in the following Content Security Policy directive: \"script-src 'self' 'sha256-4pl9dZH8ght2nZ3AX1mV23mwuukxsklzULVnAeIEKbg=' https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2",
+            "[Report Only] Refused to evaluate a string as JavaScript because 'unsafe-eval' is not an allowed source of script in the following Content Security Policy directive: \"script-src 'self' 'sha256-4pl9dZH8ght2nZ3AX1mV23mwuukxsklzULVnAeIEKbg=' https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2",
+            "[Report Only] Refused to evaluate a string as JavaScript because 'unsafe-eval' is not an allowed source of script in the following Content Security Policy directive: \"script-src 'self' 'sha256-4pl9dZH8ght2nZ3AX1mV23mwuukxsklzULVnAeIEKbg=' https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2",
+            "[Report Only] Refused to evaluate a string as JavaScript because 'unsafe-eval' is not an allowed source of script in the following Content Security Policy directive: \"script-src 'self' 'sha256-4pl9dZH8ght2nZ3AX1mV23mwuukxsklzULVnAeIEKbg=' https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2",
+            "[Report Only] Refused to evaluate a string as JavaScript because 'unsafe-eval' is not an allowed source of script in the following Content Security Policy directive: \"script-src 'self' 'sha256-4pl9dZH8ght2nZ3AX1mV23mwuukxsklzULVnAeIEKbg=' https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2",
+            "[Report Only] Refused to evaluate a string as JavaScript because 'unsafe-eval' is not an allowed source of script in the following Content Security Policy directive: \"script-src 'self' 'sha256-4pl9dZH8ght2nZ3AX1mV23mwuukxsklzULVnAeIEKbg=' https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2",
+            "[Report Only] Refused to evaluate a string as JavaScript because 'unsafe-eval' is not an allowed source of script in the following Content Security Policy directive: \"script-src 'self' 'sha256-4pl9dZH8ght2nZ3AX1mV23mwuukxsklzULVnAeIEKbg=' https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2",
+            "[Report Only] Refused to execute inline script because it violates the following Content Security Policy directive: \"script-src 'self' 'sha256-4pl9dZH8ght2nZ3AX1mV23mwuukxsklzULVnAeIEKbg=' https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2.0.0/webcomponents-loader.js https://www.unpkg.com",
+            "[Report Only] Refused to execute inline script because it violates the following Content Security Policy directive: \"script-src 'self' 'sha256-4pl9dZH8ght2nZ3AX1mV23mwuukxsklzULVnAeIEKbg=' https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2.0.0/webcomponents-loader.js https://www.unpkg.com",
+            "[Report Only] Refused to load the script 'https://plausible.io/js/script.js' because it violates the following Content Security Policy directive: \"script-src 'self' 'sha256-4pl9dZH8ght2nZ3AX1mV23mwuukxsklzULVnAeIEKbg=' https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2.0.0/webcomponents-l",
+            "[Report Only] Refused to execute inline script because it violates the following Content Security Policy directive: \"script-src 'self' 'sha256-4pl9dZH8ght2nZ3AX1mV23mwuukxsklzULVnAeIEKbg=' https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2.0.0/webcomponents-loader.js https://www.unpkg.com"
+        ],
+        "failed_requests": [
+            "https://n8niostorageaccount.blob.core.windows.net/n8nio-strapi-blobs-prod/assets/Prototype_Mark_Intro_36d2b66513.mp4",
+            "https://n8niostorageaccount.blob.core.windows.net/n8nio-strapi-blobs-prod/assets/see_and_understand_expand_4dfab97fb9.mp4",
+            "https://n8niostorageaccount.blob.core.windows.net/n8nio-strapi-blobs-prod/assets/Prototype_Olu_Intro_1b56fc34e7.mp4"
+        ],
+        "screenshot_path": "/data/screenshots/50af6f22-171c-4f96-9d8c-6ea80f06ebb8.png",
+        "failed_request_count": 3
+    },
+    "error": null,
+    "created_at": "2026-12-20T23:49:46.593846+00:00",
+    "started_at": "2026-12-20T23:50:07.238327+00:00",
+    "finished_at": "2026-12-20T23:51:04.100280+00:00"
+}

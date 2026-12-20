@@ -1,0 +1,50 @@
+{
+    "id": "9f9ff70d-0302-4346-92c8-9e23fa418fbb",
+    "url": "https://example.com/",
+    "priority": "high",
+    "status": "done",
+    "result": {
+        "url": "https://example.com/",
+        "title": "Example Domain",
+        "final_url": "https://example.com/",
+        "lighthouse": {
+            "cls": 0,
+            "lcp_ms": 1043,
+            "scores": {
+                "seo": 0.8,
+                "performance": 0.96,
+                "accessibility": 1,
+                "best-practices": 1
+            },
+            "tbt_ms": 239,
+            "speed_index_ms": 1043,
+            "lighthouse_version": "12.2.1"
+        },
+        "navigation": {
+            "paint": {
+                "first-paint": 148,
+                "first-contentful-paint": 148
+            },
+            "ttfb_ms": 100,
+            "resources": 1,
+            "load_event_ms": 194,
+            "transfer_bytes": 634,
+            "dom_content_loaded_ms": 194
+        },
+        "http_status": 200,
+        "load_ms_wall": 204,
+        "chromium_args": [
+            "--disable-dev-shm-usage",
+            "--no-sandbox",
+            "--disable-gpu"
+        ],
+        "console_errors": [],
+        "failed_requests": [],
+        "screenshot_path": "/data/screenshots/9f9ff70d-0302-4346-92c8-9e23fa418fbb.png",
+        "failed_request_count": 0
+    },
+    "error": null,
+    "created_at": "2026-12-20T23:49:46.528758+00:00",
+    "started_at": "2026-12-20T23:49:46.572352+00:00",
+    "finished_at": "2026-12-20T23:50:07.209968+00:00"
+}
